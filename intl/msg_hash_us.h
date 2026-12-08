@@ -6879,6 +6879,10 @@ MSG_HASH(MENU_ENUM_LABEL_VALUE_##T, us)
 #undef S_UINT_AT_EX_NS_H
 #undef SETTINGS_DEF_STRINGS_PASS
 MSG_HASH(
+   MENU_ENUM_LABEL_HELP_VIDEO_BACKDROP_AUTOLOAD,
+   "The first image found in the Backdrops directory is used:\n1. [content folder]/[game].png\n2. [content folder]/backdrop.png\n3. [core]/[game].png\n4. [core]/backdrop.png\n5. backdrop.png\n[content folder] is the name of the folder holding the content, [core] the core's name and [game] the content's file name without its extension. [game] is tried in full first, then with its bracketed tags dropped one at a time from the end: 'Game (USA) [!].png', 'Game (USA).png', 'Game.png'.\nEach name may also be a .jpg, .jpeg, .webp, .bmp or .tga image; .png is tried first.\nA Backdrop Image set by hand is used instead of all of these.\nThe Backdrop Image and the placement settings are not saved with the configuration: save them as a backdrop preset at the end of the Backdrop menu, for all content (global), this core, this content directory or this game. When content starts, the most specific preset found is loaded, else the defaults."
+   )
+MSG_HASH(
    MENU_ENUM_LABEL_VALUE_VIDEO_SCALE_INTEGER_SCALING_UNDERSCALE,
    "Underscale"
    )
@@ -6889,6 +6893,42 @@ MSG_HASH(
 MSG_HASH(
    MENU_ENUM_LABEL_VALUE_VIDEO_SCALE_INTEGER_SCALING_SMART,
    "Smart"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_SCALE_STRETCH,
+   "Stretch"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_SCALE_FIT,
+   "Fit"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_SCALE_FILL,
+   "Fill"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_SCALE_MANUAL,
+   "Manual"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_SCALE_SPLIT,
+   "Split"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_ALIGN_WINDOW,
+   "Window"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_ALIGN_SCREEN,
+   "Game Screen"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_WRAP_REPEAT,
+   "Repeat"
+   )
+MSG_HASH(
+   MENU_ENUM_LABEL_VALUE_VIDEO_BACKDROP_WRAP_MIRROR,
+   "Mirror"
    )
 /* GENERATED REGION: aspect ratio group (see settings_def_aspect_ratio.h). */
 #define SETTINGS_DEF_STRINGS_PASS
@@ -33922,6 +33962,22 @@ MSG_HASH(
 MSG_HASH(
    MSG_OVERRIDES_REMOVED_SUCCESSFULLY,
    "Overrides removed successfully."
+   )
+MSG_HASH(
+   MSG_BACKDROP_PRESET_SAVED,
+   "Backdrop preset saved."
+   )
+MSG_HASH(
+   MSG_BACKDROP_PRESET_REMOVED,
+   "Backdrop preset removed."
+   )
+MSG_HASH(
+   MSG_BACKDROP_PRESET_ERROR_SAVING,
+   "Error saving backdrop preset."
+   )
+MSG_HASH(
+   MSG_BACKDROP_PRESET_ERROR_REMOVING,
+   "Error removing backdrop preset."
    )
 MSG_HASH(
    MSG_OVERRIDES_UNLOADED_SUCCESSFULLY,
